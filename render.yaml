@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: magnus-musikkquiz
+    runtime: node
+    plan: free
+    buildCommand: npm install --include=dev && npm run build
+    startCommand: NODE_ENV=production node server.ts
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false
