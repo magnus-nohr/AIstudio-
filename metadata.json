@@ -1,0 +1,6 @@
+{
+  "name": "Magnus Quiz",
+  "description": "Interaktiv musikkquiz med lovlig strømming, lokale MP3-låter, stemmemodus og mobil-mentometer i sanntid.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
